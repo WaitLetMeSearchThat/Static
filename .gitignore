@@ -9,8 +9,8 @@ lerna-debug.log*
 
 node_modules
 .DS_Store
-dist
-dist-ssr
+# dist  # Uncomment this line if using GitHub Actions for deployment
+# dist-ssr  # Uncomment this line if using GitHub Actions for deployment
 coverage
 *.local
 

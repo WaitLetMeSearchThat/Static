@@ -1,4 +1,4 @@
-import { createRouter, createWebHistory } from 'vue-router';
+import { createRouter, createWebHashHistory } from 'vue-router';
 import ProcessManagementPage from '@/Pages/process/Index.vue'; 
 import WebDevelopmentPage from '@/Pages/webdev/Index.vue';
 import FundamentalsProgrammingPage from '@/Pages/fundprog/Index.vue';
@@ -31,7 +31,7 @@ const routes = [
 ];
 
 const router = createRouter({
-  history: createWebHistory(),
+  history: createWebHashHistory('/Static/'),
   routes
 });
 
